@@ -1,4 +1,4 @@
-# Zachary Djerdjouri — Developer Portfolio
+# Dev Portfolio
 
 A personal developer portfolio built with **React.js** and **Bootstrap 5**, featuring an interactive particle network background, gradient name text, and a dark blue-black aesthetic.
 
@@ -60,57 +60,6 @@ npm run build
 
 This creates an optimised static bundle in the `build/` folder, ready to deploy to GitHub Pages, Vercel, Netlify, etc.
 
----
-
-## Deploying to GitHub Pages
-
-```bash
-npm install --save-dev gh-pages
-```
-
-Add to `package.json`:
-```json
-"homepage": "https://Zachdj27.github.io/portfolio",
-"scripts": {
-  "predeploy": "npm run build",
-  "deploy": "gh-pages -d build"
-}
-```
-
-Then run:
-```bash
-npm run deploy
-```
-
----
-
-## Customising Content
-
-| What to change | File to edit |
-|---|---|
-| Your bio text & skills list | `src/components/About.js` |
-| Work experience cards | `src/components/HowIWork.js` |
-| Case study titles & descriptions | `src/components/CaseStudies.js` |
-| Nav links | `src/components/Navbar.js` |
-| Hero tagline | `src/components/Hero.js` |
-| Colours / fonts / spacing | `src/styles/global.css` |
-| Particle speed & density | `src/components/ParticleBackground.js` |
-
-### Adding a real photo
-In `src/components/About.js`, replace the `<div>` avatar block with:
-```jsx
-<img
-  src={require('../assets/photo.jpg')}
-  alt="Zachary"
-  style={{ width: 88, height: 88, borderRadius: '50%', objectFit: 'cover', marginBottom: '1.5rem' }}
-/>
-```
-Place your photo at `src/assets/photo.jpg`.
-
-### Linking case studies (when ready)
-In `src/components/CaseStudies.js`, change each `<div className="dark-card ...">` to an `<a href="/case-study-1">` tag and remove the `Coming Soon` badge.
-
----
 
 ## Tech Stack
 
