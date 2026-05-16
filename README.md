@@ -50,15 +50,6 @@ npm start
 ```
 
 The site opens automatically at [http://localhost:3000](http://localhost:3000).
-Hot-reload is enabled. Any file change updates instantly in the browser.
-
-### 3. Build for production
-
-```bash
-npm run build
-```
-
-This creates an optimised static bundle in the `build/` folder, ready to deploy to GitHub Pages, Vercel, Netlify, etc.
 
 
 ## Tech Stack
