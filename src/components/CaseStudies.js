@@ -6,7 +6,7 @@ const CASE_STUDIES = [
     category: 'Service Site',
     title: 'Local Service Business Redesign',
     description:
-      'A redesigned website for a local service business — focused on clear navigation, trust-building content, and a seamless booking flow. Applying user-centered design and heuristic evaluation principles.',
+      'A redesigned website for a local service business: Focused on clear navigation, trust-building content, and a seamless booking flow. Applying user-centered design and heuristic evaluation principles.',
     icon: '✂️',
     tags: ['UI Design', 'Figma', 'React'],
     gradientClass: 'thumb-service',
@@ -16,7 +16,7 @@ const CASE_STUDIES = [
     category: 'Jeu de Mémoire',
     title: 'Memory Card Game',
     description:
-      'An interactive memory game (jeu de mémoire) — a playful, accessible UI with smooth animations, score tracking, and engaging micro-interactions to make the experience delightful.',
+      'An interactive memory game (jeu de mémoire): A playful, accessible UI with smooth animations, score tracking, and engaging micro-interactions to make the experience delightful.',
     icon: '🃏',
     tags: ['Game Design', 'JavaScript', 'CSS Animations'],
     gradientClass: 'thumb-memory',
@@ -26,7 +26,7 @@ const CASE_STUDIES = [
     category: 'E-Commerce',
     title: 'Online Shop Experience',
     description:
-      'A full e-commerce site design — product browsing, cart management, and a streamlined checkout flow with accessibility at its core. Built with real-world conversion principles.',
+      'A full e-commerce site design: Product browsing, cart management, and a streamlined checkout flow with accessibility at its core. Built with real-world conversion principles.',
     icon: '🛒',
     tags: ['E-Commerce', 'UX Design', 'React'],
     gradientClass: 'thumb-ecommerce',
@@ -36,7 +36,7 @@ const CASE_STUDIES = [
     category: 'Analytics Dashboard',
     title: 'Data Visualization Dashboard',
     description:
-      'An analytics/BI dashboard with rich data visualizations — designed to make complex information immediately readable and actionable. Inspired by sports analytics and business intelligence.',
+      'An analytics/BI dashboard with rich data visualizations: Designed to make complex information immediately readable and actionable. Inspired by sports analytics and business intelligence.',
     icon: '📊',
     tags: ['Data Viz', 'Dashboard', 'BI'],
     gradientClass: 'thumb-analytics',
