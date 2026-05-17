@@ -52,7 +52,7 @@ function Hero() {
             marginBottom: '1.5rem',
           }}
         >
-          I build things for the web — and beyond.
+          Creating for the web, apps, and everything in between.
         </h2>
 
         <p
