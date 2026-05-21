@@ -67,7 +67,7 @@ function About() {
           </p>
           <p style={{ color: 'var(--muted)', marginBottom: '1.1rem', fontSize: '1.02rem' }}>
             I'm also an NSERC award recipient and love the intersection of strong engineering and thoughtful design.
-            Outside of code, I'm a huge sports fan — volleyball, soccer, hockey, and a proud{' '}
+            Outside of code, I'm a huge sports fan! I play volleyball, soccer, hockey, and I'm a proud{' '}
             <strong style={{ color: 'var(--text)' }}>Canadiens de Montréal</strong> fan through and through.
             Feel free to reach out if you just want to chat hockey!
           </p>

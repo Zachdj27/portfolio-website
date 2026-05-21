@@ -78,9 +78,9 @@ const EXPERIENCE_HIGHLIGHTS = [
 ];
 
 const LINKS = [
-  { label: 'SEG 3125 — UI Analysis & Design (uOttawa)', href: 'https://catalogue.uottawa.ca/en/courses/seg/#:~:text=SEG%C2%A03125%20Analysis%20and%20Design%20of%20User%20Interfaces%20(3%20units)' },
-  { label: 'Bootstrap 5 — W3Schools', href: 'https://www.w3schools.com/bootstrap5/index.php' },
-  { label: 'JavaScript — W3Schools', href: 'https://www.w3schools.com/js/default.asp' },
+  { label: 'SEG 3125 Analysis & Design of User Interface (uOttawa)', href: 'https://catalogue.uottawa.ca/en/courses/seg/#:~:text=SEG%C2%A03125%20Analysis%20and%20Design%20of%20User%20Interfaces%20(3%20units)' },
+  { label: 'Bootstrap 5 Course (W3Schools)', href: 'https://www.w3schools.com/bootstrap5/index.php' },
+  { label: 'JavaScript Course (W3Schools)', href: 'https://www.w3schools.com/js/default.asp' },
   { label: 'React Course (YouTube)', href: 'https://www.youtube.com/playlist?list=PL4cUxeGkcC9joIM91nLzd_qaH_AimmdAR' }
 ];
 

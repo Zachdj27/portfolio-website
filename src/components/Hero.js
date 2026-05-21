@@ -16,13 +16,6 @@ function Hero() {
       {/* Bootstrap container for responsive padding */}
       <div className="container-fluid px-0" style={{ maxWidth: 900 }}>
 
-        <p
-          className="anim-fade-up delay-1"
-          style={{ color: 'var(--blue-light)', fontWeight: 500, fontSize: '1rem', letterSpacing: '0.04em', marginBottom: '0.8rem' }}
-        >
-          👋 Hi, my name is
-        </p>
-
         <h1
           className="anim-fade-up delay-2"
           style={{
@@ -38,7 +31,7 @@ function Hero() {
             marginBottom: '0.3rem',
           }}
         >
-          Zachary Djerdjouri.
+          Zachary Djerdjouri
         </h1>
 
         <h2
